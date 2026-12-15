@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SmartOps AI – Business Intelligence Assistant
 
 ## Project Overview
@@ -125,3 +126,7 @@ API documentation:
 ## Project Status
 
 Working AI assistant MVP. Further improvements can include authentication, advanced evaluation, rate limiting, and cloud deployment.
+=======
+# SmartOps-AI
+AI-powered Business Intelligence Assistant using Gemini, RAG, ChromaDB and FastAPI.
+>>>>>>> f467d3ecf34c70240c20aa66d7d005c1da238d9d
